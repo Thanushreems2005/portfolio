@@ -91,8 +91,8 @@ h2{margin:0 0 1.2rem;font-weight:700;font-size:clamp(1.8rem,4.5vw,3rem);letter-s
 <h2>About</h2>
 <p class="lead about-open">Competitive by nature, curious by habit.</p>
 <p class="lead">I'd rather understand why a system works than simply make it run. Drawn to the challenge of turning large, messy datasets into reliable solutions, I enjoy exploring problems ranging from detecting anomalies across millions of transactions to designing event-driven pipelines that handle failures and recover gracefully.</p>
-<div class="tags"><span>Final-year ECE</span><span>Intern, Talencia Global</span></div>
-<div class="tags"><span>Python</span><span>Kafka</span><span>Distributed systems</span><span>RAG</span><span>KNIME</span></div>
+<div class="tags"><span>Final-year ECE, PES College of Engineering</span><span>Intern, Talencia Global</span></div>
+<div class="tags"><span>Backend &amp; APIs</span><span>Distributed Systems</span><span>Databases</span><span>AI / ML</span><span>Data Engineering</span><span>Developer Tools</span></div>
 <a class="lk" id="ab" target="_blank" rel="noopener">GitHub</a>
 </div></section>
 <section id="projects"><div class="blk"><h2>Projects</h2><p class="sub2">Click a planet.</p></div></section>
@@ -185,6 +185,8 @@ cv.addEventListener("click",closeP);
 
 const F=2300,RV=5900,E=t=>t<0?0:t>1?1:t,S=p=>p*p*(3-2*p);
 let t0=performance.now()-(reduce?RV+2500:0),trail=[],named=false,hinted=false;
+const initHash=location.hash;let initSec=null;try{initSec=initHash&&document.querySelector(initHash)}catch(_){}
+if(initSec){t0=performance.now()-RV-200;named=true;hinted=true;tt.textContent=TAG;nameEl.classList.add("on");skip.style.display="none";root.classList.remove("lock");nav.classList.add("on");setTimeout(()=>window.scrollTo({top:initSec.getBoundingClientRect().top+scrollY,behavior:"instant"}),0)}
 skip.onclick=()=>{t0=performance.now()-RV-200;trail=[]};
 function comet(px,py,len){
  for(let i=0;i<trail.length;i++){const k=i/trail.length,q=trail[i];x.fillStyle="rgba(255,255,255,"+k*.5+")";x.beginPath();x.arc(q[0],q[1],k*4.5,0,7);x.fill()}
